@@ -1,0 +1,15 @@
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+
+
+if [ -f ~/.dir_colors ]; then
+    eval "$(dircolors ~/.dir_colors)"
+else
+    dircolors -p > ~/.dir_colors
+    eval "$(dircolors ~/.dir_colors)"
+fi
+
+PS1='\[\e[38;5;154m\][\[\e[38;5;197m\]\h\[\e[0m\]@\[\e[33m\]\u\[\e[0m\] \W\[\e[38;5;154m\]]\[\e[31m\]✌️\[\e[0m\] '
+
+fastfetch
+lsblk

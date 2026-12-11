@@ -1,0 +1,10 @@
+[Icon Theme]
+Name=hippie
+Comment=Hippie icons
+Inherits=hicolor
+Directories=scalable/apps
+
+[scalable/apps]
+Size=48
+Context=Applications
+Type=Scalable
